@@ -103,7 +103,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','2291879388380275');
 fbq('track','PageView');
-fbq('track','ViewContent',{content_ids:['P8'],content_type:'product',content_category:'Nexo Apps',content_name:'Como Encontrar Produtos para Vender',value:27.9,currency:'BRL'});
+fbq('track','ViewContent',{content_ids:['P8'],content_type:'product',content_category:'Nexo Apps',content_name:'Como Encontrar Produtos para Vender',value:19.9,currency:'BRL'});
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2291879388380275&ev=PageView&noscript=1" alt=""></noscript>
 <!-- End Meta Pixel -->
@@ -122,7 +122,7 @@ fbq('track','ViewContent',{content_ids:['P8'],content_type:'product',content_cat
       <span class="chip">3 rotas, do afiliado ao produto próprio</span>
       <span class="chip">Pesquisa feita no navegador, sem aplicativo</span>
     </div>
-    <a href="#comprar" class="btn">Quero o e-book</a>
+    <a href="#comprar" class="btn">Ver condições do e-book</a>
     <p class="note">Conteúdo educacional, sem promessa de resultado.</p>
   </div>
   <img class="cover" src="img/capa.jpg" width="900" height="1165" alt="Capa do e-book Como Encontrar Produtos para Vender">
@@ -205,19 +205,17 @@ fbq('track','ViewContent',{content_ids:['P8'],content_type:'product',content_cat
 <section id="comprar">
   <div class="wrap">
     <div class="offer">
-      <div class="label" style="color:var(--gold)">Acesso imediato após a confirmação</div>
+      <div class="label" style="color:var(--gold)">Venda temporariamente pausada</div>
       <h2 style="margin-top:6px">Como Encontrar Produtos para Vender</h2>
-      <div class="price"><small>R$</small> 27,90</div>
-      <div class="note" style="margin-top:0">pagamento único</div>
+      <div class="price"><small>R$</small> 19,90</div>
+      <div class="note" style="margin-top:0">Preço previsto para a retomada, à vista</div>
       <ul class="check">
         <li><strong>E-book em PDF</strong>, 46 páginas, Equipe Nexo, 2026</li>
         <li>As 3 rotas: afiliado de físico, afiliado de infoproduto e produto próprio</li>
         <li>Método de pesquisa de mercado passo a passo</li>
         <li>2 casos simulados e 1 caso real de pesquisa</li>
-        <li>Acesso pela área de membros da Cakto</li>
       </ul>
-      <div class="bump"><strong>Opcional no checkout:</strong> Copiloto Garimpo — 30 prompts de IA por R$ 12,90. Um complemento para organizar a pesquisa com IA. Não é necessário para aplicar o livro.</div>
-      <a id="cta-checkout" href="https://pay.cakto.com.br/fjno7sd_1174046" target="_blank" rel="noopener" class="btn">Quero o e-book</a>
+      <p class="note">O checkout está indisponível no momento.</p>
       <p class="note">Garantia de 7 dias para pedir reembolso, conforme o Código de Defesa do Consumidor e as condições do checkout.</p>
     </div>
   </div>
@@ -227,10 +225,9 @@ fbq('track','ViewContent',{content_ids:['P8'],content_type:'product',content_cat
   <div class="wrap" style="max-width:820px">
     <div class="label">Dúvidas</div>
     <h2>Perguntas frequentes</h2>
-    <details><summary>Como recebo o e-book?</summary><p>Depois da confirmação do pagamento, você recebe por e-mail o acesso à área de membros da Cakto, onde o PDF fica disponível para baixar.</p></details>
+    <details><summary>Como recebo o e-book?</summary><p>O e-book é um PDF digital. As informações de acesso serão confirmadas antes da reabertura das vendas.</p></details>
     <details><summary>Serve para quem quer criar o próprio produto?</summary><p>Sim. A Parte 3 é dedicada à Rota 3, do nicho e da ideia até a validação com amostra, a oferta e o primeiro teste de venda. O método de pesquisa da Parte 4 vale para as três rotas.</p></details>
     <details><summary>Preciso de aplicativo ou ferramenta paga?</summary><p>Não. Todo o método usa o navegador e ferramentas públicas ou com plano gratuito, como a Biblioteca de Anúncios da Meta, a Central de Transparência do Google e o Google Trends. As plataformas podem mudar recursos e regras com o tempo.</p></details>
-    <details><summary>O Copiloto Garimpo está incluído nos R$ 27,90?</summary><p>Não. É um complemento opcional, oferecido no checkout por R$ 12,90.</p></details>
     <details><summary>O produto inclui licença de revenda (PLR)?</summary><p>Não. O e-book é vendido para uso pessoal do comprador.</p></details>
     <details><summary>Existe garantia?</summary><p>Você tem 7 dias, contados da confirmação da compra, para pedir o reembolso integral, conforme o Código de Defesa do Consumidor e as condições do checkout.</p></details>
   </div>
@@ -245,20 +242,5 @@ fbq('track','ViewContent',{content_ids:['P8'],content_type:'product',content_cat
 <div style="padding:1rem;text-align:center;line-height:2;background:#fff;color:#243349"><a style="color:#174982;text-decoration:underline" href="https://conecta.morollo.com.br/">Catálogo Conecta Digital</a></div>
 </footer>
 
-<script>
-  // Repassa parâmetros de campanha da landing para o checkout
-  (function () {
-    var base = 'https://pay.cakto.com.br/fjno7sd_1174046';
-    var keep = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck'];
-    var params = new URLSearchParams(window.location.search);
-    var out = new URLSearchParams();
-    keep.forEach(function (key) { if (params.has(key)) out.set(key, params.get(key)); });
-    var cta = document.getElementById('cta-checkout');
-    if (cta) cta.href = base + (out.toString() ? '?' + out.toString() : '');
-    if (cta) cta.addEventListener('click', function () {
-      try { if (window.fbq) { fbq('track', 'InitiateCheckout', {content_ids:['P8'],content_type:'product',content_category:'Nexo Apps',content_name:'Como Encontrar Produtos para Vender',value:27.9,currency:'BRL'}); } } catch (err) {}
-    });
-  })();
-</script>
 </body>
 </html>
