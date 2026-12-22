@@ -37,9 +37,9 @@ fbq('track','ViewContent',{content_ids:['P8','P9','P13','P14','P15'],content_typ
 <div class="grid">
 <article class="card"><span class="number">ETAPA 1 · LIVRO DIGITAL</span><h3>Como Encontrar Produtos para Vender</h3><p>O método para pesquisar produtos e ofertas, escolher entre ser afiliado ou criar o próprio produto e decidir com critério.</p><div class="price">R$ 19,90</div><p><small>Total no Pix, em pagamento único. Garantia de 7 dias.</small></p><div class="actions"><a class="button" href="/metodogarimpo/#comprar">Ver oferta do e-book</a></div></article>
 
-<article class="card"><span class="number">ETAPA 2 · APLICATIVO · META ADS</span><h3>Radar Pro</h3><p>Pesquise anúncios ativos da Meta, veja quem está há mais tempo no ar e faça o Raio-X da oferta com IA, com plano de criativo ao final.</p><div class="price">R$ 29,90 <small>/ 30 dias</small></div><p><small>Pagamento único, sem renovação automática. No Pix, R$ 30,89 com a taxa de R$ 0,99 da Cakto.</small></p><div class="actions"><a class="button" href="/radar-pro/">Conhecer e comprar Radar Pro</a></div></article>
+<article class="card"><span class="number">ETAPA 2 · APLICATIVO · META ADS</span><h3>Radar Pro</h3><p>Pesquise anúncios ativos da Meta, veja quem está há mais tempo no ar e faça o Raio-X da oferta com IA, com plano de criativo ao final.</p><div class="price">R$ 29,90 <small>/ 30 dias</small></div><p><small>Pagamento único, sem renovação automática. No Pix, R$ 30,89 com a taxa de R$ 0,99 da Cakto.</small></p><div class="actions"><a class="button" data-nexo-journey="P9" href="/radar-pro/">Conhecer e comprar Radar Pro</a></div></article>
 
-<article class="card"><span class="number">ETAPA 2 · APLICATIVO · TIKTOK</span><h3>Radar Tok Studio</h3><p>Trabalhe referências do TikTok e saia com roteiro vertical, storyboard e prompts prontos para produzir o seu criativo.</p><div class="price">R$ 29,90 <small>/ 30 dias</small></div><p><small>Pagamento único, sem renovação automática. No Pix, R$ 30,89 com a taxa de R$ 0,99 da Cakto.</small></p><div class="actions"><a class="button" href="https://conecta.morollo.com.br/radar-creative-ai/">Conhecer e comprar Radar Tok Studio</a></div></article>
+<article class="card"><span class="number">ETAPA 2 · APLICATIVO · TIKTOK</span><h3>Radar Tok Studio</h3><p>Trabalhe referências do TikTok e saia com roteiro vertical, storyboard e prompts prontos para produzir o seu criativo.</p><div class="price">R$ 29,90 <small>/ 30 dias</small></div><p><small>Pagamento único, sem renovação automática. No Pix, R$ 30,89 com a taxa de R$ 0,99 da Cakto.</small></p><div class="actions"><a class="button" data-nexo-journey="P14" href="https://conecta.morollo.com.br/radar-creative-ai/">Conhecer e comprar Radar Tok Studio</a></div></article>
 
 <article class="card"><span class="number">ETAPA 5 · GUIA DIGITAL</span><h3>Vídeo que Vende</h3><p>O guia de produção e revisão de vídeo: estrutura, abertura, demonstração e chamada para revisar o criativo antes de testar.</p><div class="price">R$ 24,90</div><p><small>Pagamento único, Pix ou cartão pelo Hub de Vendas. Garantia de 7 dias.</small></p><div class="actions"><a class="button" href="https://hub-vendas-production.up.railway.app/p/video-que-vende#checkout">Comprar por R$ 24,90</a><a class="button outline" href="/video-que-vende/">Conhecer o guia</a></div></article>
 
@@ -64,4 +64,28 @@ fbq('track','ViewContent',{content_ids:['P8','P9','P13','P14','P15'],content_typ
 
 <footer><strong>Coleção Garimpo e Marketing Digital — Equipe Nexo</strong><p>Suporte: <a href="mailto:pedro.morollo@yahoo.com">pedro.morollo@yahoo.com</a> · <a href="/legal/privacidade.html">Privacidade</a> · <a href="/legal/termos.html">Termos</a></p><p>Conteúdo educacional. Plataformas mudam regras e indicadores; confira sempre na data da consulta. Nenhum produto da coleção promete vendas ou resultado financeiro.</p></footer>
 </div>
+<script id="nexo-garimpo-utm">(function(){'use strict';
+function carryUtm(link, targetOrigin, targetPath) {
+  const target = new URL(link.getAttribute('href'), location.href);
+  if (target.origin !== targetOrigin || target.pathname !== targetPath) return false;
+  const input = new URL(location.href).searchParams;
+  let changed = false;
+  for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id']) {
+    const values = input.getAll(key);
+    if (values.length !== 1 || target.searchParams.has(key)) continue;
+    const value = values[0].trim();
+    // Only campaign labels/IDs: no email, URL, control chars, or standalone CPF/CNPJ-like values.
+    if (!/^[\p{L}\p{N}][\p{L}\p{N} ._~|+:-]{0,119}$/u.test(value)
+        || value.includes('://') || /^\d{11}$|^\d{14}$/.test(value)) continue;
+    target.searchParams.set(key,value);
+    changed = true;
+  }
+  if(changed) link.setAttribute('href',target.toString());
+  return true;
+}
+const p9 = document.querySelector('[data-nexo-journey="P9"]');
+const p14 = document.querySelector('[data-nexo-journey="P14"]');
+if(p9) carryUtm(p9,'https://pmorollo.shop','/radar-pro/');
+if(p14) carryUtm(p14,'https://conecta.morollo.com.br','/radar-creative-ai/');
+})();</script>
 </body></html>
